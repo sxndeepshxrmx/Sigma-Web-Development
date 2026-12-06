@@ -1,5 +1,9 @@
 import requests
 
+# <!-------Client Browser Server------> 
+  #  <!-------Skeleton Car (HTML) ---BEAUTY Car Paint (CSS) ------BRAIN Car Engine (JS)----->
+    
+
 client = "Client"
 browser = "Browser"
 server = "https://example.com"
